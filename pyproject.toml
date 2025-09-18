@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "raidgar98_my_proj"                  # zmień na unikalną nazwę, np. "mylib-krzysztof"
+version = "0.1.0"
+description = "Prosta biblioteka przykład (Poetry)"
+authors = ["raidgar98 <raidgar98@onet.pl>"]
+readme = "README.md"
+license = "MIT"
+repository = "https://github.com/raidgar98/raidgar98_my_proj"
+keywords = ["example", "hello"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[tool.poetry.dependencies]
+python = ">=3.10"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
